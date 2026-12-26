@@ -1,0 +1,7 @@
+/vendor/
+/composer.lock
+/out/
+*.csv
+!examples/support.csv
+!examples/reordered.csv
+__pycache__/

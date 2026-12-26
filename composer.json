@@ -1,0 +1,17 @@
+{
+    "name": "dasta-gmbh/support-export-masker",
+    "description": "Mask email and ticket fields in a three-column support CSV while preserving numeric order references.",
+    "type": "library",
+    "license": "Apache-2.0",
+    "homepage": "https://www.dasta-gmbh.de/en/insights/text-privacy-check/#support-export-masker",
+    "keywords": ["csv", "support", "masking", "privacy"],
+    "authors": [{"name": "DASTA GmbH"}],
+    "support": {
+        "source": "https://github.com/DASTA-GmbH/support-export-masker",
+        "issues": "https://github.com/DASTA-GmbH/support-export-masker/issues"
+    },
+    "require": {"php": "^8.2"},
+    "autoload": {"psr-4": {"Dasta\\SupportExportMasker\\": "src/"}},
+    "bin": ["bin/mask.php"],
+    "scripts": {"test": "@php tests/run.php"}
+}
